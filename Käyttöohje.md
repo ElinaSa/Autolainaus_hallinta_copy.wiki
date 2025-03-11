@@ -10,11 +10,13 @@ Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuks
 
 _Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa... (2)_.
 
+
 Jos tietokanta on asennettu samaan tietokoneeseen hallintasovelluksen kanssa asetukset ovat seuraavat:
 
 ![image](https://github.com/user-attachments/assets/2e6b898b-01f7-46c9-8834-f0e5f589a53a)
 
 _Tietokantapalvelimen oletusasetukset_
+
 
 Kysy käytettävä salasana tietokantapalvelimen pääkäyttäjältä. Salasanan tallennetaan tietokoneelle salakirjoitettuna ja se syötetään, kun järestelmä otetaan käyttöön tai jos salasana halutaan tietoturvasyistä muuttaa.
 
@@ -25,6 +27,7 @@ Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varat
 ![image](https://github.com/user-attachments/assets/e1a28598-2b29-4859-961c-1da941bac25e)
 
 Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen:
+
 ![image](https://github.com/user-attachments/assets/803728e4-f45d-4b50-9dc8-8aeb800ec814)
 
 _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virheilmoitus kuitataan painamalla `OK`-painiketta (1). Jos haluaa teknisen selityksen virheen syystä, se saadaan painikkeella (2), jonka nimi on `Show Details...`. Se näyttää ruudun jossa on tietokantapalvelimen antama englannin kielinen virheilmoitus. Sen saa piiloon painamalla painiketta `Hide Details` (2)._
@@ -36,6 +39,7 @@ Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä, mukaan lukie
 ![image](https://github.com/user-attachments/assets/36a6ee53-e806-4a18-b5f7-08fcbb265b95)
 
 _Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
+
 
 ### Auton kuva
 
@@ -49,8 +53,8 @@ Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan kä
 Raportit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan tallentuvat autojen lainaus- ja palautusajat sekä kenellä auto on ollut käytössä. Raporttisivu näyttää seuraavalta:
 
 ![image](https://github.com/user-attachments/assets/c0c39cda-a6a3-42b9-b035-77695db99d71)
-
 _Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluista ajotiedoista (`Ajopaivakirja`) tai autoittain lajitellusta ajopäiväkirjasta (`Autoittain`). Raportteja voi tarkastella tietystä päivämäärästä alkaen (2) ja haluttuun päivämäärään asti (3). Oletuksena rajaus on vuoden alusta kuluvaan päivään. Tarvittaessa tulokset voidaan rajata tiettyyn henkilöön henkilötunnuksen perusteella (4), tai tiettyyn autoon rekisterinumeron perusteella (4). Sekä henkilö- että autorajoitusta voi käyttää samanaikaisesti. Yhdessä aikarajausten kanssa voidaan selvittää esim. tietyn auton käyttöä haluttuna päivänä._
+
 
 ## Käyttäjien ja autojen poistaminen
 
@@ -60,7 +64,8 @@ Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole 
 
 _Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
+
 ![image](https://github.com/user-attachments/assets/c6bbde3e-3289-4d86-81ec-4a8358f51f4b)
 
-Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2).
+_Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
