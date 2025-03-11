@@ -1,10 +1,10 @@
 # Tietokantapalvelin 
-Tietokanta asennetaan samaan koneeseen hallintaohjelman kanssa tai tarvittaessa erilliselle tietokantapalvelimelle. Sovellus on toteutettu `PostgreSQL 16` -version avulla. Palvelimen asennuspaketti saadaan osoitteesta: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
+Tietokanta asennetaan samaan koneeseen hallintaohjelman kanssa tai tarvittaessa erilliselle tietokantapalvelimelle. Sovellus on toteutettu **PostgreSQL 16** -version avulla. Palvelimen asennuspaketti saadaan osoitteesta: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
 
-Jos palvelin asennetaan Linux-alustalle, tarvitaan jakelukohtainen asennus. Esim. `Debian 12`-ohje löytyy osoitteesta: https://docs.vultr.com/how-to-install-postgresql-on-debian-12
+Jos palvelin asennetaan Linux-alustalle, tarvitaan jakelukohtainen asennus. Esim. **Debian 12**-ohje löytyy osoitteesta: https://docs.vultr.com/how-to-install-postgresql-on-debian-12
 
 ## Käyttäjätunnukset
-Sovelluksen käyttämistä varten palvelimelle luodaan käyttäjätunnus autolainaus. Sen asetukset ovat seuraavat:
+Sovelluksen käyttämistä varten palvelimelle luodaan käyttäjätunnus `autolainaus`. Sen asetukset ovat seuraavat:
 ```
 -- Role: autolainaus
 -- DROP ROLE IF EXISTS autolainaus;
@@ -43,8 +43,10 @@ CREATE DATABASE autolainaus
 COMMENT ON DATABASE autolainaus
     IS 'Rasekon auto-osaston ajopäiväkirjasovellus';
 ```
+> 💡 PGAdimin 4 saattaa ilmoittaa, että tietokantaa ei voi luoda transaktion (tapahtuman sisällä). Poista koodista kommentit ja kommentin lisäys. Kommentin voi sen jälkeen lisätä suorittamalla komennon `COMMENT ON DATABASE autolainaus IS 'Rasekon auto-osaston ajopäiväkirjasovellus'`; tietokannan luomisen jälkeen.
+
 ## Taulujen luominen
-Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
+Taulujen luominen pitää tehdä käsitemallin mukaisessa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
 
 
 ### Ryhma-taulu POISTETTIIN LOPULLISESTA VERSIOSTA ASIAKKAAN TOIVEESTA!
@@ -239,7 +241,9 @@ COMMENT ON COLUMN public.lainaus.palautus
     IS 'Palautuksen päivä ja kellonaika';
 ```
 ## Näkymät
+
 Raportit ja osa käyttöliittymän listoista perustuu näkymiin. Sovellus tarvitsee seuraavat näkymät:
+
  ### Ajossa-näkymä
 ```
 -- View: public.ajossa
@@ -343,6 +347,7 @@ GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 ```
 ## Testiaineistot
+
 Tietokantapalvelimen toiminta voidaan testata syöttämällä Rasekon autot:
 
 * XUX-682 Volkswagen Caravelle pakettiauto 8 hlö
