@@ -84,7 +84,7 @@ coll = COLLECT(
 ```
 Konfiguraatiotiedostossa olevaan `datas`-listaan lisätään tarvittavat lisätiedostot, kuten asetustiedostot jne. Tiedostosta saadaan myös poistettua Python-konsoli lopullisesta versiosta.
 
-Tiedostojen lisääminen asennuspakettiin
+## Tiedostojen lisääminen asennuspakettiin
 Seuraavassa kuvassa näkyy pyinstallerin luoma `dist`-hakemisto resurssien hallinnasta katsottuna. Sovelluksen vaatimat kirjasto ja moduulit on pakattu `_internal`-kansioon `.pyd`-muodossa. Sovelluksen koodi on käännetty `.exe`-tiedostoksi `administrative.exe`. Asetustiedosto `settings.json` on luotu sovelluksesta käsin. Se olisi voitu myös kopioida käännöksen yhteydessä lisäämällä `datas=[]`-listaan tiedoston nimi ja suhteellinen polku suhteessa `.exe`-tiedostoon. Nimi ja polku määritellään monikkona (tuple), esim. `datas=[('settings.json', '.')],`.
 
 PyInstaller-ohjelman dokumentaation mukaan resurssit, kuten kuva- ja äänitiedostot kannattaa tallentaa saman nimiseen kansioon, kuin mitä lähdekoodissa on käytetty. Esim. `noPicture.png`, joka sijaitsee repositorion `uiPictures`-kansiossa voidaan kopioida sovellukseen seuraavalla monikolla `('uiPictures\noPicture.png', 'uipictures')`. Jokerimerkkien avulla voidaan kopioida kaikki tietyn tyyppiset tiedostot, esim. png-kuvatiedostot, `('uiPictures\*.png', 'uipictures')`. PyInstallerissa voidaan käyttää hakemistoerottimena sekä Windowsin `\`-merkkiä että muissa käyttöjärjestelmissä `/`-merkkiä. Huomaa, että nykyisin `\`on myös erikoismerkkien tunniste (escape character), jolloin kenoviiva on `\\`. Tämä saattaa aiheuttaa ongelmia käännöksen suorittamisessa, joten kannattaa käyttää kauttaviivaa `/`.
